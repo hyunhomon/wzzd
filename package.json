@@ -1,0 +1,32 @@
+{
+  "name": "wzzd",
+  "version": "1.0.0",
+  "description": "Awesome UI Wizard",
+  "bin": {
+    "wzzd": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsup src/index.ts --format cjs --watch",
+    "build": "tsup src/index.ts --format cjs --dts --out-dir dist",
+    "test": "echo \"No test yet\" && exit 0"
+  },
+  "keywords": [
+    "wzzd",
+    "figma",
+    "ui"
+  ],
+  "author": "hyunhomon",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.0",
+    "inquirer": "^12.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
