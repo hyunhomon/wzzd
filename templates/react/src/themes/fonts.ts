@@ -1,0 +1,88 @@
+import type { Fonts } from './type';
+
+export const fonts: Fonts = {
+  xll: {
+    font: 'Pretendard',
+    weight: 800,
+    scale: 40,
+    line: '48px',
+    lgap: 0,
+  },
+  xlm: {
+    font: 'Pretendard',
+    weight: 800,
+    scale: 36,
+    line: '44px',
+    lgap: 0,
+  },
+  xls: {
+    font: 'Pretendard',
+    weight: 800,
+    scale: 32,
+    line: '40px',
+    lgap: 0,
+  },
+  ll: {
+    font: 'Pretendard',
+    weight: 700,
+    scale: 28,
+    line: '34px',
+    lgap: 0,
+  },
+  lm: {
+    font: 'Pretendard',
+    weight: 700,
+    scale: 24,
+    line: '28px',
+    lgap: 0,
+  },
+  ls: {
+    font: 'Pretendard',
+    weight: 700,
+    scale: 20,
+    line: '24px',
+    lgap: 0,
+  },
+  ml: {
+    font: 'Pretendard',
+    weight: 600,
+    scale: 18,
+    line: '22px',
+    lgap: 0,
+  },
+  mm: {
+    font: 'Pretendard',
+    weight: 600,
+    scale: 16,
+    line: '20px',
+    lgap: 0,
+  },
+  ms: {
+    font: 'Pretendard',
+    weight: 600,
+    scale: 14,
+    line: '18px',
+    lgap: 0,
+  },
+  sl: {
+    font: 'Pretendard',
+    weight: 500,
+    scale: 16,
+    line: '20px',
+    lgap: 0,
+  },
+  sm: {
+    font: 'Pretendard',
+    weight: 500,
+    scale: 14,
+    line: '18px',
+    lgap: 0,
+  },
+  ss: {
+    font: 'Pretendard',
+    weight: 500,
+    scale: 12,
+    line: '16px',
+    lgap: 0,
+  },
+};
